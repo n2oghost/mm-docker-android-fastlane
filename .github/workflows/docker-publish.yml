@@ -28,7 +28,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v6
         with:
-          images: softartdev/android-fastlane
+          images: n2oghost/android-fastlane
           tags: type=ref,event=tag
 
       - name: Build and push Docker image
